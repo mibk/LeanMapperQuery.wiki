@@ -4,7 +4,7 @@ Vlastní příkazy
 Kromě [[základních příkazů | zakladni-prikazy]], které jsou již přítomny, lze do vlastního *query objektu* definovat vlastní příkazy. Pro definování vlastního příkazu musíte vytvořit zpravidla *protected* metodu `command<JménoPříkazu>($parametry)`. Potom máte k dispozici následující API:
 
 * `$this->fluent`, tedy instance `LeanMapper\Fluent`, jejíž úpravou docílíte kýženého chování vlastního příkazu *query objektu*.
-* Metodu `$this->parseStatement($statement)`, která převádí *vysokoúrovňová* data `@field` na odpovídající `[tabulka].[sloupec]`. *Také umožňuje automatické joinování pomocí [[tečkové notace|parsovani]].*
+* Metodu `$this->parseStatement($statement)`, která převádí *vysokoúrovňová* data `@field` na odpovídající `[tabulka].[sloupec]`. *Také umožňuje automatické joinování pomocí [[tečkové notace|parsovani#te%C4%8Dkov%C3%A1-notace]].*
 
 Příkazy pod pokličkou
 ---------------------
