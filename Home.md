@@ -1,1 +1,1 @@
-Lean Mapper Query je nyní pod aktivním vývojem s cílem vytvořit *stabilní verzi 1.0*.
+Lean Mapper Query je vcelku stabilní. Přispívání v podobě oprav chyb je vítáno. Knihovna je nicméně velmi konzervativní, co se týče přidávání nových funkcionalit.
